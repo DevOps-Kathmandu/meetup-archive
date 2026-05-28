@@ -8,3 +8,10 @@ Thumbs.db
 
 # CLI metadata
 .antigravitycli/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
